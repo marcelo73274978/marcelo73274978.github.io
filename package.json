@@ -1,0 +1,23 @@
+{
+  "name": "nova-platform",
+  "version": "1.0.0",
+  "description": "Plataforma digital NOVA - Apuestas, Juegos y Servicios",
+  "type": "module",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "build": "echo 'Build script - customize as needed'",
+    "deploy": "echo 'Deploy script - customize as needed'"
+  },
+  "keywords": [
+    "platform",
+    "gaming",
+    "commerce",
+    "digital",
+    "nova"
+  ],
+  "author": "NOVA Team",
+  "license": "MIT",
+  "devDependencies": {
+    "tailwindcss": "^3.0.0"
+  }
+}

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOVA - Gana hasta 200%</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;900&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="antialiased">
+
+    <div class="grain-texture"></div>
+    <div class="mesh-gradient"></div>
+
+    <!-- NAVEGACIÓN -->
+    <nav class="fixed top-0 w-full z-[1000] px-10 py-8 nav-container">
+        <div class="max-w-[1400px] mx-auto flex justify-between items-center">
+            
+            <div class="flex items-center space-x-12">
+                <div class="text-2xl font-black tracking-tighter hover:scale-110 transition cursor-pointer">NOVA</div>
+                
+                <div class="flex items-center space-x-8 text-[12px] font-bold uppercase tracking-[0.2em] text-gray-500">
+                    
+                    <!-- MENÚ DESPLEGABLE -->
+                    <div class="group relative">
+                        <button class="mag-link text-white flex items-center gap-2 py-4">
+                            Producto 
+                            <svg class="w-3 h-3 opacity-40 group-hover:rotate-180 transition" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </button>
+                        
+                        <div class="mega-menu-wrapper absolute top-full left-[-50px] pt-4">
+                            <div class="glass-panel w-[850px] rounded-[32px] p-10 grid grid-cols-12 gap-10 border-glow-active">
+                                
+                                <!-- PRODUCTOS PRINCIPALES -->
+                                <div class="col-span-4 space-y-8">
+                                    <h4 class="text-[10px] font-mono text-indigo-400 tracking-[0.4em]">PRODUCTOS</h4>
+                                    <div class="space-y-2">
+                                        <a href="pages/deportes.html" class="menu-item group/item cursor-pointer p-4 rounded-2xl hover:bg-white/[0.03] transition block">
+                                            <div class="flex items-center gap-4">
+                                                <div class="menu-icon w-10 h-10 rounded-xl bg-indigo-500/10 flex items-center justify-center border border-indigo-500/20 text-indigo-400">⚡</div>
+                                                <div>
+                                                    <p class="text-sm font-bold text-white">Deportes</p>
+                                                    <p class="text-[11px] text-gray-500">Apuesta por tu Equipo Favorito</p>
+                                                </div>
+                                            </div>
+                                        </a>
+                                        <a href="pages/juegos.html" class="menu-item group/item cursor-pointer p-4 rounded-2xl hover:bg-white/[0.03] transition block">
+                                            <div class="flex items-center gap-4">
+                                                <div class="menu-icon w-10 h-10 rounded-xl bg-purple-500/10 flex items-center justify-center border border-purple-500/20 text-purple-400">🎮</div>
+                                                <div>
+                                                    <p class="text-sm font-bold text-white">Juegos</p>
+                                                    <p class="text-[11px] text-gray-500">Juega y Gana Dinero Rapido</p>
+                                                </div>
+                                            </div>
+                                        </a>                                                  
+                                    </div>
+                                </div>
+
+                                <!-- PRODUCTOS SECUNDARIOS -->
+                                <div class="col-span-4 space-y-8 border-l border-white/5 pl-10">
+                                    <h4 class="text-[10px] font-mono text-gray-500 tracking-[0.4em]">SERVICIOS</h4>
+                                    <div class="space-y-6">
+                                        <a href="pages/anuncios.html" class="group/link flex items-center justify-between cursor-pointer">
+                                            <span class="text-sm text-gray-300 group-hover/link:text-white transition">Anuncios</span>
+                                            <span class="text-[10px] font-mono opacity-0 group-hover/link:opacity-100 transition">v4.0</span>
+                                        </a>
+                                        <a href="pages/comercios.html" class="group/link flex items-center justify-between cursor-pointer">
+                                            <span class="text-sm text-gray-300 group-hover/link:text-white transition">Comercios Marketing</span>
+                                            <span class="text-[10px] font-mono opacity-0 group-hover/link:opacity-100 transition">PUSH</span>
+                                        </a>
+                                        <a href="pages/otros-servicios.html" class="group/link flex items-center justify-between cursor-pointer">
+                                            <span class="text-sm text-gray-300 group-hover/link:text-white transition">Otros Servicios</span>
+                                            <span class="text-[10px] font-mono opacity-0 group-hover/link:opacity-100 transition">SEC</span>
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <!-- DESCARGA APK -->
+                                <div class="col-span-4 bg-gradient-to-br from-indigo-500/10 to-transparent rounded-3xl p-8 border border-indigo-500/20 relative overflow-hidden group/card">
+                                    <div class="absolute -top-10 -right-10 w-32 h-32 bg-indigo-500/20 blur-3xl group-hover/card:scale-150 transition-transform duration-700"></div>
+                                    <div class="relative z-10">
+                                        <span class="text-[9px] font-black bg-indigo-500 px-2 py-0.5 rounded text-white tracking-widest uppercase">Descarga la APK</span>
+                                        <h5 class="text-lg font-bold mt-4">Klic - klic Market™</h5>
+                                        <p class="text-xs text-gray-500 mt-2 leading-relaxed italic">"Donde encontraras juegos populares y ganar dinero real, tambien puedes publitar tus negocios, vender y comprar."</p>
+                                        <button onclick="downloadAPK()" class="mt-6 text-[10px] font-black border-b border-indigo-500 pb-1 hover:text-indigo-400 transition">haga click para descargar</button>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="pages/precios.html" class="mag-link text-white py-4 transition">Precios</a>
+                    <a href="pages/promociones.html" class="mag-link text-white py-4 transition">Promociones</a>
+                </div>
+            </div>
+
+            <div class="flex items-center space-x-6">
+                <button class="btn-primary">Get Started</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SECCIÓN HERO -->
+    <main class="hero-section px-10">
+        <div class="text-center">
+            <h1 class="hero-title gradient-text">NOVA</h1>
+            <p class="hero-subtitle gradient-text">Gana hasta 200%</p>
+        </div>
+    </main>
+
+    <!-- SCRIPT PRINCIPAL -->
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>
